@@ -1,0 +1,32 @@
+/* Blog Section Styles */
+.blog-card {
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.3s ease;
+}
+
+.blog-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(0, 224, 184, 0.3);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4), 0 0 30px rgba(0, 224, 184, 0.1);
+}
+
+.blog-image-container {
+  position: relative;
+  overflow: hidden;
+}
+
+.blog-image-zoom {
+  transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.blog-card:hover .blog-image-zoom {
+  transform: scale(1.05);
+}
+
+.blog-newsletter-input {
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.blog-newsletter-input:focus {
+  border-color: #00e0b8;
+  box-shadow: 0 0 15px rgba(0, 224, 184, 0.2);
+}

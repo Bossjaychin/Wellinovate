@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 340" fill="none">
+    <g stroke="#00e0b8" stroke-width="52" stroke-linecap="round" stroke-linejoin="round">
+        <!-- Left vertical bar -->
+        <line x1="100" y1="60" x2="100" y2="270" />
+        <!-- Bottom-left diagonal of W (down to center valley) -->
+        <polyline points="100,270 200,130 300,270" />
+        <!-- Right arm going up-right -->
+        <line x1="300" y1="270" x2="410" y2="80" />
+    </g>
+    <!-- Right vertical tick stroke -->
+    <g stroke="#00e0b8" stroke-width="52" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="410" y1="80" x2="410" y2="180" />
+    </g>
+</svg>

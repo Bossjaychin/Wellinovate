@@ -1,0 +1,141 @@
+.hiw {
+    background: var(--navy);
+    position: relative;
+    overflow: hidden;
+}
+
+.hiw::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background:
+        radial-gradient(ellipse at 20% 50%, rgba(12, 158, 138, 0.12) 0%, transparent 55%),
+        radial-gradient(ellipse at 80% 50%, rgba(34, 197, 94, 0.08) 0%, transparent 55%);
+    pointer-events: none;
+}
+
+.hiw__steps {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0;
+    position: relative;
+    margin-bottom: 64px;
+}
+
+.hiw__step {
+    position: relative;
+    padding: 0 24px;
+}
+
+.hiw__connector {
+    position: absolute;
+    top: 48px;
+    right: -1px;
+    width: 50%;
+    height: 2px;
+    background: linear-gradient(90deg, rgba(12, 158, 138, 0.5), rgba(12, 158, 138, 0.1));
+    z-index: 1;
+}
+
+.hiw__step-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+    padding: 40px 20px;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    border-radius: var(--radius-lg);
+    background: rgba(255, 255, 255, 0.025);
+    backdrop-filter: blur(8px);
+    transition: all 0.25s ease;
+}
+
+.hiw__step-inner:hover {
+    border-color: rgba(12, 158, 138, 0.3);
+    background: rgba(12, 158, 138, 0.05);
+    transform: translateY(-4px);
+}
+
+.hiw__step-num {
+    font-family: var(--font-heading);
+    font-size: 3rem;
+    font-weight: 900;
+    color: rgba(12, 158, 138, 0.15);
+    line-height: 1;
+    position: absolute;
+    top: 16px;
+    right: 20px;
+}
+
+.hiw__icon {
+    width: 64px;
+    height: 64px;
+    background: linear-gradient(135deg, var(--teal), var(--teal-dark));
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    margin-bottom: 20px;
+    box-shadow: 0 8px 24px rgba(12, 158, 138, 0.35);
+    animation: pulse-glow 3s ease-in-out infinite;
+}
+
+.hiw__step-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--white);
+    margin-bottom: 12px;
+}
+
+.hiw__step-body {
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.6);
+    line-height: 1.65;
+    margin-bottom: 16px;
+}
+
+.hiw__module {
+    font-size: 0.72rem;
+    font-weight: 600;
+    font-family: var(--font-heading);
+    color: var(--teal-light);
+    background: rgba(12, 158, 138, 0.12);
+    border: 1px solid rgba(12, 158, 138, 0.2);
+    padding: 4px 12px;
+    border-radius: 100px;
+    letter-spacing: 0.03em;
+}
+
+.hiw__cta {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    text-align: center;
+}
+
+.hiw__cta-sub {
+    font-size: 0.88rem;
+    color: rgba(255, 255, 255, 0.45);
+}
+
+@media (max-width: 768px) {
+    .hiw__steps {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .hiw__connector {
+        display: none;
+    }
+
+    .hiw__step {
+        padding: 0;
+    }
+}

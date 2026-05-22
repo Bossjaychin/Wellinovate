@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 340" fill="none">
+    <!--
+    Wellinovate W monogram
+    Stroked paths with round caps to replicate the thick rounded-stroke logo
+    Color: #28B245 (brand green)
+    Background: transparent
+  -->
+    <g stroke="#28B245" stroke-width="52" stroke-linecap="round" stroke-linejoin="round">
+        <!--
+      The mark consists of 3 connected strokes forming: left bar + W valley + right checkmark arm
+
+      1. Left vertical bar (top-left to bottom-left corner of W)
+    -->
+        <line x1="100" y1="60" x2="100" y2="270" />
+        <!--
+      2. Bottom-left diagonal of W (down to center valley)
+    -->
+        <polyline points="100,270 200,130 300,270" />
+        <!--
+      3. Right arm going up-right (the checkmark/arrow arm)
+         From the right peak of the W going up-right
+    -->
+        <line x1="300" y1="270" x2="410" y2="80" />
+    </g>
+    <!--
+    The right vertical bar — short descending stroke from top of right arm
+    Looking at the logo, the right side has a distinct short downward stroke at the top-right
+    that forms a tick mark shape
+  -->
+    <g stroke="#28B245" stroke-width="52" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="410" y1="80" x2="410" y2="180" />
+    </g>
+</svg>

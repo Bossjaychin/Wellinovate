@@ -1,0 +1,32 @@
+/* FAQ Section Styling */
+.faq-accordion-item {
+  transition: border-color 0.3s ease, background-color 0.3s ease;
+}
+
+.faq-accordion-item:hover {
+  border-color: rgba(0, 224, 184, 0.3);
+  background-color: rgba(6, 28, 33, 0.6);
+}
+
+.faq-trigger {
+  width: 100%;
+  text-align: left;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.faq-content-wrapper {
+  overflow: hidden;
+}
+
+.faq-content {
+  padding: 0 1.5rem 1.5rem 1.5rem;
+  color: #94a3b8;
+  line-height: 1.6;
+  font-size: 0.925rem;
+}
